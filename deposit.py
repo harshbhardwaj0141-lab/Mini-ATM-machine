@@ -1,6 +1,6 @@
 import util2
 def deposit_money():
-    amount=input("Enter amount to be deposit")
+    amount=input("Enter amount to be deposit ")
     if amount.isdigit():
         amount=int(amount)
         if amount>0:
